@@ -1,7 +1,7 @@
 # Welcome to the bdfs wiki!
 This page includes list of wiki documents and FAQs
 - Wiki related to [APIs](https://github.com/suahnkim/bdfs/wiki/API-documents)
-- Wiki related to [Upcoming Tutorials](https://github.com/suahnkim/bdfs/wiki/Upcoming-Tutorials-Events) 
+- Wiki related to [Upcoming Tutorials](https://github.com/suahnkim/bdfs/wiki/Upcoming-Tutorials) 
 
 ## FAQs
 ### Q1. What is bdfs? 
