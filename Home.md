@@ -1,6 +1,6 @@
 ![Korea University logo](https://koreauniv.pure.elsevier.com/skin/headerImage/)
 # Welcome to the bdfs wiki!
-This page will include FAQs and events related to the bdfs projects. 
+This page includes list of wiki documents and FAQs
 - Wiki related to [APIs](https://github.com/suahnkim/bdfs/wiki/API-documents)
 - Wiki related to [Upcoming Events](https://github.com/suahnkim/bdfs/wiki/Upcoming-Tutorials-Events) 
 
