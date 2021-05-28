@@ -1,3 +1,4 @@
+![Korea University logo](https://koreauniv.pure.elsevier.com/skin/headerImage/)
 ### Korea University class
 - Registration & date: We are negotiating with professors to host a special guest lecture class about bdfs. This class will be open only to students who are enrolled in the class. For non-students, an open lecture will be opened in 2022.  
 - Language: English
