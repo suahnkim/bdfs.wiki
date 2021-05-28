@@ -2,23 +2,6 @@
 # Welcome to the bdfs wiki!
 This page will include FAQs and events related to the bdfs projects. 
 
-## Upcoming Tutorials Events
-### Korea University class
-- Registration & date: We are negotiating with professors to host a special guest lecture class about bdfs. This class will be open only to students who are enrolled in the class. For non-students, an open lecture will be opened in 2022.  
-- Language: English
-- Duration: ~ 1.5 hours 
-- Topics: Introduction to bdfs
-- Reference documents: 
-
-### Onsite (hosted @ Korea University)
-- Due to Covid 19, we don't have any plans to organize any onsite events in 2021. 
-
-### Offline (hosted via zoom)
-- Registration & date: The registration will be done by a google 
-- Language: English
-- Duration: ~ 1 hour
-- Topics: It will cover bdfs subsystems and an academic paper related to it.  
-- Reference documents: 
 
 ## FAQs
 ### Q1. What is bdfs? 
