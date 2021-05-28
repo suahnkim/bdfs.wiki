@@ -7,15 +7,19 @@ This page will include FAQs and events related to the bdfs projects. The locatio
 - search-node: https://github.com/suahnkim/bdfs/blob/main/search-node/D115.%EB%B3%B5%ED%95%A9%EC%BB%A8%ED%85%90%EC%B8%A0%20%EA%B2%80%EC%83%89API.0.6.docx
 - storage-node: https://github.com/suahnkim/bdfs/blob/main/storage-node/readme.docx
 
-## Tutorials Events
-### Onsite
-- 
+## Upcoming Tutorials Events
+### Korea University classes
+- We are negotiating with professors to host a special guest lecture class about BDFS. This class will be open only to students who are enrolled in the class. 
+
+### Onsite (hosted @ Korea University)
+- Due to Covid 19, we don't have any plans to organize any onsite events in 2021. 
+
 ### Offline
--
- 
+- We are  
+
 ## FAQs
-### Q1. Who is this page maintained by? 
-- iaslab, School of Cybersecurity, Korea University 
-### Q2. What is bdfs useful for? 
+### Q1. What is bdfs? 
 - 
+### Q2. Who is this page maintained by? 
+- iaslab, School of Cybersecurity, Korea University 
 ### Q3.    
