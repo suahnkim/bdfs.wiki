@@ -1,4 +1,3 @@
-![Korea University logo](https://koreauniv.pure.elsevier.com/skin/headerImage/)
 # Welcome to the bdfs wiki!
 This page includes list of wiki documents and FAQs
 - Wiki related to [APIs](https://github.com/suahnkim/bdfs/wiki/API-documents)
