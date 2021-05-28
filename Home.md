@@ -1,7 +1,8 @@
 ![Korea University logo](https://koreauniv.pure.elsevier.com/skin/headerImage/)
 # Welcome to the bdfs wiki!
 This page will include FAQs and events related to the bdfs projects. 
-
+- Wiki related to [APIs](https://github.com/suahnkim/bdfs/wiki/API-documents)
+- Wiki related to [Upcoming Events](https://github.com/suahnkim/bdfs/wiki/Upcoming-Tutorials-Events) 
 
 ## FAQs
 ### Q1. What is bdfs? 
@@ -12,5 +13,3 @@ This page will include FAQs and events related to the bdfs projects.
 
 ### Q3. Who is this page maintained by? 
 - iaslab, School of Cybersecurity, Korea University 
-
-![iaslab logo](https://iaslab.org/img/iaslab_logo/iaslab_logo_website.png)
