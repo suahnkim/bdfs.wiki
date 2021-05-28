@@ -11,7 +11,7 @@ This page includes list of wiki documents and FAQs
 ### Q2. Why is it hosted @ github, gitlab, and gitee? 
 - All three main-branches are synced from github, however we opened gitlab and gitee for special cases. gitlab is open for private development, whereas gitee is opened to Chinese users (in case github or gitlab becomes banned). 
 
-### Q3 Is there any academic or white paper related to bdfs?
+### Q3. Is there any academic or white paper related to bdfs?
 - See [Rentable CDN Using Blockchain and Proof of Provenance](https://www.mdpi.com/2076-3417/10/18/6570). Although not identical, it is a paper related to bdfs. 
 
 ### Q4. Who is this page maintained by? 
