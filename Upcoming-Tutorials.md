@@ -16,7 +16,7 @@
 - **Topics:** Onsite hands on tutorial of bdfs.
 - **Reference documents:** TBD.
 
-### Online tutorial (hosted via zoom)
+### Online live tutorial (hosted via zoom)
 - **Location:** Online. 
 - **Registration & date:** TBD.
 - **Language:** English.
@@ -24,3 +24,11 @@
 - **Topics:** It will cover bdfs subsystems and an academic paper related to it.  
 - **Reference documents:** TBD.
 ![Zoom online class](https://www.insidehighered.com/sites/default/server_files/media/Screen%20Shot%202020-04-28%20at%208.32.17%20PM.png)
+
+### Online video tutorial 
+- **Location:** Online. 
+- **Registration & date:** TBD.
+- **Language:** English.
+- **Duration:** ~ 0.5 hour.
+- **Topics:** It will cover bdfs subsystems and an academic paper related to it.  
+- **Reference documents:** TBD.
